@@ -2,7 +2,7 @@ package Basics;
 
 import java.util.HashMap;
 
-public class firstNonRChar {
+public class FirstNonRChar {
     
     public char firstNRChar(String s)
     {
@@ -30,7 +30,7 @@ public class firstNonRChar {
     public static void main(String[] args) {
         
         String s  = "aabbccdde";
-        firstNonRChar ob = new firstNonRChar();
+        FirstNonRChar ob = new FirstNonRChar();
         char result = ob.firstNRChar(s);
         System.out.print("Non repeating character in string is : " +result);
     }

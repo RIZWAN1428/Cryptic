@@ -2,7 +2,7 @@ package Basics;
 
 import java.util.HashSet;
 
-public class containsDuplicate {
+public class ContainsDuplicate {
     
     public boolean  contDuplicate(int[] numbers)
     {
