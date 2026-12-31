@@ -29,8 +29,8 @@ public class KokoBanana {
 
     }
 
-    int hoursNeeded(int[] piles, int k) {
-    int hours = 0;
+    long hoursNeeded(int[] piles, int k) {
+    long hours = 0;
     for (int pile : piles) {
         int count = pile / k;
         if( pile%k !=0) count++;
