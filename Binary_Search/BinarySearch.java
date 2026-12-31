@@ -13,9 +13,9 @@ public class BinarySearch {
             int mid = (left + right) / 2 ;
             if(target == nums[mid])
                 return mid;
-            if(target < nums[mid])
+            else if(target < nums[mid])
                 right =  mid-1;
-            if(target > nums[mid])
+            else
                 left = mid+1;
             
         }
